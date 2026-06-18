@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SuperKids: Lucknow's premier Child Care & Gastro-Liver Clinic. Led by top-rated Pediatric Gastroenterologists and Child Specialists. Complete child healthcare and vaccination.">
+  <title>SuperKids : Child Care & Gastro-Liver Clinic | Lucknow</title>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            clinical: {
+              teal: '#0d9488',
+              tealHover: '#0f766e',
+              blue: '#0284c7',
+              blueHover: '#0369a1',
+              bg: '#f8fafc',
+              coral: '#ff7e67',
+              coralHover: '#e0634c',
+            }
+          },
+          fontFamily: {
+            heading: ['Poppins', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+  <!-- TOP INFO BAR -->
+  <div class="bg-teal-900 text-white py-2 px-4 text-sm hidden md:block border-b border-teal-800">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center space-x-6">
+        <span><i class="fas fa-phone mr-2 text-teal-400"></i> Call Us: <a href="tel:07800094446" class="hover:text-teal-300 transition-colors font-medium">07800094446</a></span>
+        <span><i class="fas fa-map-marker-alt mr-2 text-teal-400"></i> Gomti Nagar, Lucknow</span>
+      </div>
+      <div class="flex items-center space-x-4">
+        <span class="live-indicator bg-emerald-500 w-2.5 h-2.5 rounded-full inline-block mr-1"></span>
+        <span class="text-xs text-teal-200">Clinic open today (9:00 AM - 8:00 PM)</span>
+        <a href="https://wa.me/917800094446" target="_blank" class="hover:text-teal-300 ml-4 flex items-center space-x-1">
+          <i class="fab fa-whatsapp text-emerald-400 text-base"></i>
+          <span>WhatsApp Chat</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER / NAVIGATION -->
+  <header id="header" class="sticky top-0 z-40 transition-all duration-300 bg-white/80 border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+        <!-- Logo / Name -->
+        <a href="#home" class="flex items-center space-x-3 group">
+          <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-teal-500 to-sky-500 flex items-center justify-center text-white shadow-md shadow-teal-100 transform group-hover:scale-105 transition-transform duration-300">
+            <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/>
+              <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M9.5 9.5C9.5 8.67157 10.6193 8 12 8C13.3807 8 14.5 8.67157 14.5 9.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+            </svg>
+          </div>
+          <div>
+            <span class="text-xl font-bold tracking-tight text-slate-900 block group-hover:text-teal-600 transition-colors">Super<span class="text-teal-600">Kids</span></span>
+            <span class="text-[9px] uppercase font-semibold text-slate-500 tracking-wider -mt-1 block">Child & Gastro-Liver Clinic</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex space-x-8">
+          <a href="#home" class="text-teal-600 font-semibold hover:text-teal-700 transition-colors py-2 text-sm tracking-wide">Home</a>
+          <a href="#about" class="text-gray-600 hover:text-teal-600 transition-colors py-2 text-sm tracking-wide">About Us</a>
+          <a href="#services" class="text-gray-600 hover:text-teal-600 transition-colors py-2 text-sm tracking-wide">Specialized Services</a>
+          <a href="#reviews" class="text-gray-600 hover:text-teal-600 transition-colors py-2 text-sm tracking-wide">Parent Reviews</a>
+          <a href="#contact" class="text-gray-600 hover:text-teal-600 transition-colors py-2 text-sm tracking-wide">Contact Us</a>
+        </nav>
+
+        <!-- CTA Action Button -->
+        <div class="hidden md:flex items-center">
+          <a href="#appointment" class="btn-shimmer bg-gradient-to-r from-teal-500 to-sky-500 hover:from-teal-600 hover:to-sky-600 text-white font-medium px-6 py-2.5 rounded-full shadow-lg shadow-teal-100 hover:shadow-teal-200 transition-all duration-300 text-sm flex items-center space-x-2">
+            <i class="far fa-calendar-alt text-base"></i>
+            <span>Book Appointment</span>
+          </a>
+        </div>
+
+        <!-- Mobile Menu Toggle Button -->
+        <div class="md:hidden">
+          <button id="mobile-menu-btn" type="button" aria-expanded="false" class="inline-flex items-center justify-center p-2 rounded-lg text-slate-600 hover:text-teal-600 hover:bg-slate-50 focus:outline-none transition-colors" aria-label="Toggle Navigation Menu">
+            <i class="fas fa-bars text-xl transition-all duration-300"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer Menu -->
+    <div id="mobile-menu" class="hidden md:hidden flex-col bg-white border-t border-slate-100 px-4 pt-2 pb-6 space-y-3 shadow-xl">
+      <a href="#home" class="block text-teal-600 font-semibold px-3 py-2 rounded-lg hover:bg-slate-50">Home</a>
+      <a href="#about" class="block text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg hover:bg-slate-50">About Us</a>
+      <a href="#services" class="block text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg hover:bg-slate-50">Specialized Services</a>
+      <a href="#reviews" class="block text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg hover:bg-slate-50">Parent Reviews</a>
+      <a href="#contact" class="block text-gray-600 hover:text-teal-600 px-3 py-2 rounded-lg hover:bg-slate-50">Contact Us</a>
+      <div class="pt-2 border-t border-slate-100">
+        <a href="#appointment" class="w-full text-center bg-gradient-to-r from-teal-500 to-sky-500 text-white font-medium px-4 py-3 rounded-xl shadow-lg block">
+          <i class="far fa-calendar-alt mr-2"></i>Book Appointment
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="relative overflow-hidden pt-12 pb-20 md:py-28 bg-gradient-to-b from-sky-50/70 via-white to-slate-50">
+    <!-- Background Accents -->
+    <div class="absolute top-0 right-0 w-96 h-96 bg-teal-200/20 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute bottom-10 left-10 w-80 h-80 bg-orange-200/10 rounded-full blur-3xl -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        
+        <!-- Hero Text -->
+        <div class="lg:col-span-7 space-y-6 text-left reveal-item">
+          <!-- Top Badge -->
+          <div class="hero-badge-interactive inline-flex items-center space-x-2 bg-teal-50 border border-teal-100 text-teal-700 py-1.5 px-4 rounded-full text-xs font-semibold uppercase tracking-wider cursor-pointer shadow-sm hover:shadow transition-shadow">
+            <span class="flex h-2 w-2 relative">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-teal-400 opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-teal-500"></span>
+            </span>
+            <span> Lucknow's Trusted Child Specialist</span>
+          </div>
+
+          <!-- Main Title -->
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
+            Advanced Care For <span class="text-transparent bg-clip-text bg-gradient-to-r from-teal-500 to-sky-500">Your Child's</span> Health & Smile
+          </h1>
+
+          <!-- Taglines -->
+          <div class="space-y-1">
+            <h2 class="text-lg sm:text-xl font-semibold text-slate-700 flex items-center space-x-2">
+              <i class="fas fa-stethoscope text-teal-600 text-sm"></i>
+              <span>Child Specialist in Lucknow</span>
+            </h2>
+            <h2 class="text-lg sm:text-xl font-semibold text-slate-700 flex items-center space-x-2">
+              <i class="fas fa-baby text-sky-600 text-sm"></i>
+              <span>Pediatric Gastroenterologist in Lucknow</span>
+            </h2>
+          </div>
+
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl leading-relaxed">
+            Welcome to <strong>SuperKids : Child Care & Gastro-Liver Clinic</strong>. We specialize in comprehensive pediatric healthcare, advanced gastrointestinal diagnostics, and pediatric liver disease treatment.
+          </p>
+
+          <!-- Core Specialization Bullet Points -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+            <div class="flex items-start space-x-2.5">
+              <div class="flex-shrink-0 w-5 h-5 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center mt-1">
+                <i class="fas fa-check text-2xs"></i>
+              </div>
+              <span class="text-sm font-medium text-slate-700">Specialist Gastrointestinal & Liver Care</span>
+            </div>
+            <div class="flex items-start space-x-2.5">
+              <div class="flex-shrink-0 w-5 h-5 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center mt-1">
+                <i class="fas fa-check text-2xs"></i>
+              </div>
+              <span class="text-sm font-medium text-slate-700">Complete Vaccination & Growth Monitoring</span>
+            </div>
+            <div class="flex items-start space-x-2.5">
+              <div class="flex-shrink-0 w-5 h-5 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center mt-1">
+                <i class="fas fa-check text-2xs"></i>
+              </div>
+              <span class="text-sm font-medium text-slate-700">Childhood Allergy & Nutrition Guidance</span>
+            </div>
+            <div class="flex items-start space-x-2.5">
+              <div class="flex-shrink-0 w-5 h-5 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center mt-1">
+                <i class="fas fa-check text-2xs"></i>
+              </div>
+              <span class="text-sm font-medium text-slate-700">Friendly, Child-Centric Clinical Environment</span>
+            </div>
+          </div>
+
+          <!-- CTAs -->
+          <div class="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4 pt-4">
+            <a href="#appointment" class="btn-shimmer bg-gradient-to-r from-teal-500 to-sky-500 hover:from-teal-600 hover:to-sky-600 text-white font-semibold px-8 py-3.5 rounded-full shadow-lg shadow-teal-100 hover:shadow-teal-200 transition-all text-center">
+              Schedule Appointment <i class="fas fa-arrow-right ml-2 text-xs"></i>
+            </a>
+            <a href="#services" class="border border-slate-200 bg-white hover:bg-slate-50 text-slate-700 font-semibold px-8 py-3.5 rounded-full transition-all text-center">
+              Explore Services
+            </a>
+          </div>
+
+          <!-- Social Proof Badge -->
+          <div class="pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-start sm:items-center space-y-2 sm:space-y-0 sm:space-x-4">
+            <div class="flex -space-x-2">
+              <span class="w-10 h-10 rounded-full border-2 border-white bg-teal-100 text-teal-800 font-bold flex items-center justify-center text-xs shadow-sm">K</span>
+              <span class="w-10 h-10 rounded-full border-2 border-white bg-sky-100 text-sky-800 font-bold flex items-center justify-center text-xs shadow-sm">P</span>
+              <span class="w-10 h-10 rounded-full border-2 border-white bg-orange-100 text-orange-800 font-bold flex items-center justify-center text-xs shadow-sm">S</span>
+            </div>
+            <div>
+              <div class="flex items-center space-x-1 text-amber-400">
+                <i class="fas fa-star text-sm animate-pulse-soft"></i>
+                <i class="fas fa-star text-sm animate-pulse-soft"></i>
+                <i class="fas fa-star text-sm animate-pulse-soft"></i>
+                <i class="fas fa-star text-sm animate-pulse-soft"></i>
+                <i class="fas fa-star text-sm animate-pulse-soft"></i>
+                <span class="text-slate-800 font-bold text-sm ml-1">5.0/5.0 Stars</span>
+              </div>
+              <span class="text-xs text-slate-500 block sm:inline">Rated 5.0 Stars by over 1,009+ Happy Parents</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Illustration / Image -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end reveal-item delay-200">
+          <div class="relative w-full max-w-md animate-float">
+            <!-- Back decoration element -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-teal-300 to-sky-300 rounded-3xl transform rotate-6 scale-95 opacity-20 filter blur-lg"></div>
+            
+            <!-- White card holding illustration -->
+            <div class="bg-white rounded-3xl p-4 shadow-xl border border-slate-100 relative z-10">
+              <img src="hero-doctor.png" alt="SuperKids Pediatric Clinic Mascot and Illustration" class="w-full h-auto rounded-2xl select-none" loading="eager">
+              
+              <!-- Floating Clinic Feature Indicator 1 -->
+              <div class="absolute -top-4 -left-4 bg-white px-4 py-2 rounded-xl shadow-md border border-slate-50 flex items-center space-x-2 text-xs font-semibold text-slate-700 animate-pulse-soft">
+                <div class="w-6 h-6 rounded-lg bg-orange-100 text-orange-600 flex items-center justify-center text-xs">
+                  <i class="fas fa-heart text-2xs"></i>
+                </div>
+                <span>Pediatric Specialist</span>
+              </div>
+
+              <!-- Floating Clinic Feature Indicator 2 -->
+              <div class="absolute -bottom-4 -right-4 bg-white px-4 py-2 rounded-xl shadow-md border border-slate-50 flex items-center space-x-2 text-xs font-semibold text-slate-700 animate-pulse-soft" style="animation-delay: 1.5s">
+                <div class="w-6 h-6 rounded-lg bg-teal-100 text-teal-600 flex items-center justify-center text-xs">
+                  <i class="fas fa-baby-carriage text-2xs"></i>
+                </div>
+                <span>Liver Clinic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK INFO HIGHLIGHTS -->
+  <section class="py-8 bg-teal-50 border-y border-teal-100/50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="flex items-center space-x-4 p-3 hover:bg-white/50 rounded-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-teal-600 text-white flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fas fa-map-marked-alt"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-900 text-sm">Gomti Nagar, Lucknow</h4>
+            <span class="text-xs text-slate-500 block">Opposite Sky Jumper Trampoline Park</span>
+          </div>
+        </div>
+        <div class="flex items-center space-x-4 p-3 hover:bg-white/50 rounded-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-sky-600 text-white flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fas fa-headset"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-900 text-sm">Call / WhatsApp Booking</h4>
+            <span class="text-xs text-slate-500 block"><a href="tel:07800094446" class="hover:text-teal-600">07800094446</a></span>
+          </div>
+        </div>
+        <div class="flex items-center space-x-4 p-3 hover:bg-white/50 rounded-xl transition-all duration-300">
+          <div class="w-12 h-12 rounded-xl bg-orange-500 text-white flex items-center justify-center text-xl flex-shrink-0">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div>
+            <h4 class="font-bold text-slate-900 text-sm">Timings: Mon - Sat</h4>
+            <span class="text-xs text-slate-500 block">9:00 AM - 1:00 PM | 4:30 PM - 8:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- About Left (Profile / Badging) -->
+        <div class="lg:col-span-5 reveal-item">
+          <div class="relative">
+            <!-- Background Shape -->
+            <div class="absolute -top-10 -left-10 w-32 h-32 bg-orange-100 rounded-full -z-10 opacity-60"></div>
+            
+            <!-- Lead Doctor/Clinic Showcase Panel -->
+            <div class="bg-gradient-to-tr from-teal-50 to-sky-50 rounded-3xl p-8 border border-slate-100 shadow-sm relative overflow-hidden">
+              <div class="absolute top-0 right-0 w-24 h-24 bg-teal-200/20 rounded-full blur-xl"></div>
+              
+              <!-- Pediatric Icon/Mascot representation -->
+              <div class="w-16 h-16 rounded-2xl bg-white text-teal-600 flex items-center justify-center shadow-md mb-6 border border-slate-100">
+                <i class="fas fa-user-md text-3xl"></i>
+              </div>
+
+              <h3 class="text-2xl font-bold text-slate-900">Dr. Afzal Ehsan</h3>
+              <p class="text-teal-600 font-semibold text-sm mb-4">Senior Pediatric Specialist & Gastroenterologist</p>
+              
+              <div class="space-y-3.5 text-sm text-slate-600 border-t border-slate-200/60 pt-4">
+                <p>
+                  Specializing in complex gastrointestinal, liver, and nutritional disorders in children of all ages.
+                </p>
+                <p>
+                  Committed to delivering evidence-based clinical pediatric care with a friendly, stress-free clinical environment that kids love.
+                </p>
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-200/60 flex justify-between text-center">
+                <div>
+                  <span class="block text-2xl font-bold text-teal-600">10+</span>
+                  <span class="text-2xs text-slate-500 font-semibold uppercase tracking-wider">Years Exp</span>
+                </div>
+                <div>
+                  <span class="block text-2xl font-bold text-sky-600">25k+</span>
+                  <span class="text-2xs text-slate-500 font-semibold uppercase tracking-wider">Kids Treated</span>
+                </div>
+                <div>
+                  <span class="block text-2xl font-bold text-orange-500">100%</span>
+                  <span class="text-2xs text-slate-500 font-semibold uppercase tracking-wider">Safety Care</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- About Right (Text Copy) -->
+        <div class="lg:col-span-7 space-y-6 reveal-item delay-200">
+          <div class="space-y-2">
+            <span class="text-teal-600 font-bold uppercase tracking-widest text-xs block">Who We Are</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+              Lucknow's Center of Clinical Excellence for Child Health & Gastric Care
+            </h2>
+          </div>
+
+          <p class="text-slate-600 leading-relaxed">
+            At **SuperKids : Child Care & Gastro-Liver Clinic**, we understand that children are not just miniature adults. Their physiology, development, and gastro-intestinal tracts are unique and demand highly specialized, focused clinical attention.
+          </p>
+
+          <p class="text-slate-600 leading-relaxed">
+            We are proud to serve families in Gomti Nagar and the greater Lucknow area. Dr. Afzal Ehsan offers specialized clinical care targeting a broad spectrum of childhood conditions. Our clinical pathway focuses on clear diagnostics, minimal medications, parental counseling, and complete transparency.
+          </p>
+
+          <!-- Focus areas -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+            <div class="border border-slate-100 p-4 rounded-2xl bg-slate-50 hover:bg-white hover:shadow-md hover:border-teal-200 transition-all duration-300">
+              <div class="flex items-center space-x-3 mb-2">
+                <span class="w-8 h-8 rounded-lg bg-teal-100 text-teal-600 flex items-center justify-center text-sm"><i class="fas fa-baby"></i></span>
+                <h4 class="font-bold text-slate-900 text-sm">Pediatric Gastro Clinic</h4>
+              </div>
+              <p class="text-xs text-slate-500 leading-relaxed">Dedicated therapies for chronic diarrhea, recurring stomach pain, food allergies, acidity, vomiting, and pediatric liver issues.</p>
+            </div>
+            
+            <div class="border border-slate-100 p-4 rounded-2xl bg-slate-50 hover:bg-white hover:shadow-md hover:border-teal-200 transition-all duration-300">
+              <div class="flex items-center space-x-3 mb-2">
+                <span class="w-8 h-8 rounded-lg bg-sky-100 text-sky-600 flex items-center justify-center text-sm"><i class="fas fa-syringe"></i></span>
+                <h4 class="font-bold text-slate-900 text-sm">Vaccination & Growth</h4>
+              </div>
+              <p class="text-xs text-slate-500 leading-relaxed">Structured immunization pathways matching both government panels and advanced optional panels along with regular height/weight progress charts.</p>
+            </div>
+          </div>
+
+          <div class="pt-2">
+            <a href="#appointment" class="inline-flex items-center justify-center space-x-2 text-teal-600 font-bold hover:text-teal-700 transition-colors group">
+              <span>Learn more about clinic protocols</span>
+              <i class="fas fa-arrow-right text-xs group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES GRID SECTION -->
+  <section id="services" class="py-20 md:py-28 bg-slate-50 border-t border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3 reveal-item">
+        <span class="text-teal-600 font-bold uppercase tracking-widest text-xs">Our Specialty Clinics</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          Comprehensive Clinical Services For Growing Children
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-teal-500 to-sky-500 mx-auto rounded-full mt-2"></div>
+        <p class="text-slate-600 text-sm sm:text-base pt-2">
+          From basic child health screening to specialized gastrointestinal diagnostics, we provide clinical care using modern techniques in Gomti Nagar.
+        </p>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Card 1: General Pediatrics -->
+        <div class="service-card bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col justify-between reveal-item">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-teal-50 text-teal-600 flex items-center justify-center mb-6 text-2xl font-bold shadow-sm">
+              <i class="fas fa-baby"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">General Pediatrics</h3>
+            <p class="text-slate-500 text-sm leading-relaxed service-brief">
+              Comprehensive clinical evaluation, growth charting, childhood asthma management, skin rashes, allergies, and treatment of common bacterial & viral infections.
+            </p>
+            <div class="service-details hidden text-slate-600 text-xs space-y-2 mt-2 pt-2 border-t border-slate-100">
+              <p><strong>Primary Areas of Care:</strong></p>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Growth & developmental milestone screening.</li>
+                <li>Childhood asthma, chronic cough, and respiratory health.</li>
+                <li>Infectious diseases management (Dengue, Typhoid, Malaria).</li>
+                <li>Pediatric allergy screenings & skin eczema therapies.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100/60 flex items-center justify-between">
+            <button class="service-detail-btn text-teal-600 font-bold text-xs hover:text-teal-700 transition-colors flex items-center">
+              Learn More <i class="fas fa-chevron-down ml-1 text-2xs transition-transform duration-300"></i>
+            </button>
+            <span class="text-slate-400 text-2xs font-semibold">Specialist Care</span>
+          </div>
+        </div>
+
+        <!-- Card 2: Gastrointestinal Care -->
+        <div class="service-card bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col justify-between reveal-item delay-100">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-sky-50 text-sky-600 flex items-center justify-center mb-6 text-2xl font-bold shadow-sm">
+              <i class="fas fa-cookie-bite"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Gastrointestinal Care</h3>
+            <p class="text-slate-500 text-sm leading-relaxed service-brief">
+              Advanced clinical management of digestive disorders in children, addressing recurring abdominal pain, chronic diarrhea, constipation, celiac disease, and reflux.
+            </p>
+            <div class="service-details hidden text-slate-600 text-xs space-y-2 mt-2 pt-2 border-t border-slate-100">
+              <p><strong>Gastro Conditions Handled:</strong></p>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Chronic & recurring abdominal pain.</li>
+                <li>Celiac disease diagnosis & gluten-free planning.</li>
+                <li>Severe, prolonged diarrhea & malabsorption.</li>
+                <li>Pediatric reflux, chronic vomiting, and GERD.</li>
+                <li>Chronic constipation & toilet training guidance.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100/60 flex items-center justify-between">
+            <button class="service-detail-btn text-teal-600 font-bold text-xs hover:text-teal-700 transition-colors flex items-center">
+              Learn More <i class="fas fa-chevron-down ml-1 text-2xs transition-transform duration-300"></i>
+            </button>
+            <span class="text-sky-500 text-2xs font-semibold">Super-Specialty</span>
+          </div>
+        </div>
+
+        <!-- Card 3: Liver Disease Treatment -->
+        <div class="service-card bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col justify-between reveal-item delay-200">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-red-50 text-red-500 flex items-center justify-center mb-6 text-2xl font-bold shadow-sm">
+              <i class="fas fa-lungs"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Liver Disease Treatment</h3>
+            <p class="text-slate-500 text-sm leading-relaxed service-brief">
+              Highly specialized diagnostics and therapeutic pathways for neonatal jaundice, acute liver failure, metabolic liver syndromes, and pediatric hepatitis.
+            </p>
+            <div class="service-details hidden text-slate-600 text-xs space-y-2 mt-2 pt-2 border-t border-slate-100">
+              <p><strong>Hepatology Specialties:</strong></p>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Neonatal Jaundice & biliary abnormalities.</li>
+                <li>Viral Hepatitis (A, B, C, E) tracking & support.</li>
+                <li>Metabolic & genetic liver disorders.</li>
+                <li>Portal Hypertension & pediatric splenomegaly.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100/60 flex items-center justify-between">
+            <button class="service-detail-btn text-teal-600 font-bold text-xs hover:text-teal-700 transition-colors flex items-center">
+              Learn More <i class="fas fa-chevron-down ml-1 text-2xs transition-transform duration-300"></i>
+            </button>
+            <span class="text-red-500 text-2xs font-semibold">Super-Specialty</span>
+          </div>
+        </div>
+
+        <!-- Card 4: Child Nutrition & Dietetics -->
+        <div class="service-card bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col justify-between reveal-item">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-orange-50 text-orange-500 flex items-center justify-center mb-6 text-2xl font-bold shadow-sm">
+              <i class="fas fa-apple-alt"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Child Nutrition Guidance</h3>
+            <p class="text-slate-500 text-sm leading-relaxed service-brief">
+              Treatment plans for child growth faltering, picky eating habits, severe acute malnutrition, childhood obesity, and food allergies/intolerances.
+            </p>
+            <div class="service-details hidden text-slate-600 text-xs space-y-2 mt-2 pt-2 border-t border-slate-100">
+              <p><strong>Clinical Nutrition Services:</strong></p>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Infant weaning plans & nutritional coaching.</li>
+                <li>Addressing failure-to-thrive (poor weight gain).</li>
+                <li>Elimination diet charting for food allergies.</li>
+                <li>Counseling for picky eaters & micronutrient deficiencies.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100/60 flex items-center justify-between">
+            <button class="service-detail-btn text-teal-600 font-bold text-xs hover:text-teal-700 transition-colors flex items-center">
+              Learn More <i class="fas fa-chevron-down ml-1 text-2xs transition-transform duration-300"></i>
+            </button>
+            <span class="text-orange-500 text-2xs font-semibold">Essential Support</span>
+          </div>
+        </div>
+
+        <!-- Card 5: Complete Immunization / Vaccination -->
+        <div class="service-card bg-white rounded-3xl p-8 border border-slate-100 shadow-sm flex flex-col justify-between reveal-item delay-100">
+          <div>
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-6 text-2xl font-bold shadow-sm">
+              <i class="fas fa-syringe"></i>
+            </div>
+            <h3 class="text-xl font-bold text-slate-900 mb-3">Vaccination Programs</h3>
+            <p class="text-slate-500 text-sm leading-relaxed service-brief">
+              Immunization pathways from birth through adolescence. We supply and administer state-of-the-art painless vaccines matching IAP guidelines.
+            </p>
+            <div class="service-details hidden text-slate-600 text-xs space-y-2 mt-2 pt-2 border-t border-slate-100">
+              <p><strong>Vaccine Schedules:</strong></p>
+              <ul class="list-disc pl-4 space-y-1">
+                <li>Standard immunizations (Polio, BCG, MMR, Hepatitis).</li>
+                <li>Optional modern vaccines (Influenza, Chickenpox, HPV).</li>
+                <li>Catch-up vaccination charts for missed doses.</li>
+                <li>Digital records and reminders for upcoming dosages.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-slate-100/60 flex items-center justify-between">
+            <button class="service-detail-btn text-teal-600 font-bold text-xs hover:text-teal-700 transition-colors flex items-center">
+              Learn More <i class="fas fa-chevron-down ml-1 text-2xs transition-transform duration-300"></i>
+            </button>
+            <span class="text-emerald-500 text-2xs font-semibold">Essential Support</span>
+          </div>
+        </div>
+
+        <!-- Callout: Immediate Booking Promo -->
+        <div class="bg-gradient-to-tr from-teal-600 to-sky-600 rounded-3xl p-8 text-white shadow-md flex flex-col justify-between reveal-item delay-200">
+          <div>
+            <span class="text-teal-200 font-bold text-xs tracking-wider uppercase">Need Advice?</span>
+            <h3 class="text-2xl font-extrabold mt-2 mb-4 leading-snug">Have a child suffering from chronic stomach ache?</h3>
+            <p class="text-teal-50/90 text-sm leading-relaxed">
+              Don't wait for symptoms to worsen. Consult Dr. Afzal Ehsan, a specialized Pediatric Gastroenterologist. Register today for a clinical consultation.
+            </p>
+          </div>
+          <div class="pt-6 mt-6">
+            <a href="#appointment" class="w-full bg-white hover:bg-slate-50 text-teal-800 font-bold py-3 px-6 rounded-2xl shadow text-center block transition-all">
+              Book Appointment Now
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE APPOINTMENT FORM SECTION -->
+  <section id="appointment" class="py-20 md:py-28 bg-white relative overflow-hidden">
+    <!-- Visual background blobs -->
+    <div class="absolute -top-20 -right-20 w-80 h-80 bg-sky-100 rounded-full blur-3xl -z-10"></div>
+    <div class="absolute -bottom-20 -left-20 w-80 h-80 bg-teal-50 rounded-full blur-3xl -z-10"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Form Info Left -->
+        <div class="lg:col-span-5 space-y-6 text-left reveal-item">
+          <span class="text-teal-600 font-bold uppercase tracking-widest text-xs block">Easy Booking</span>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 leading-tight">
+            Schedule a Visit With Our Pediatric Specialist
+          </h2>
+          <div class="w-16 h-1 bg-gradient-to-r from-teal-500 to-sky-500 rounded-full mt-2"></div>
+          
+          <p class="text-slate-600 text-sm leading-relaxed">
+            Fill out this scheduling form to request an appointment slot. Since this is a prototype system, submitting this form will simulate a real-time hospital scheduling request and present you with your clinic booking slip instantly.
+          </p>
+
+          <div class="space-y-4 pt-4">
+            <div class="flex items-center space-x-3.5">
+              <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center text-sm flex-shrink-0">
+                <i class="fas fa-lock"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-xs">Secure Clinical Booking</h4>
+                <p class="text-2xs text-slate-500">Your details are safe and confidential</p>
+              </div>
+            </div>
+            
+            <div class="flex items-center space-x-3.5">
+              <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center text-sm flex-shrink-0">
+                <i class="fas fa-clock"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-slate-900 text-xs">Rapid confirmation</h4>
+                <p class="text-2xs text-slate-500">We verify slots within 2 hours of clinical timing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Card Right -->
+        <div class="lg:col-span-7 reveal-item delay-200">
+          <div class="bg-white rounded-3xl p-6 sm:p-10 border border-slate-100 shadow-xl relative">
+            <form id="appointment-form" class="space-y-5">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Child's Name -->
+                <div>
+                  <label for="child-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Child's Full Name <span class="text-red-500">*</span></label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fas fa-child"></i></span>
+                    <input type="text" id="child-name" required placeholder="e.g. Kabir Sharma" class="w-full pl-10 pr-4 py-3 border border-slate-200 rounded-xl text-sm form-input-focus transition-all text-slate-800">
+                  </div>
+                </div>
+
+                <!-- Child's Age -->
+                <div>
+                  <label for="child-age" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Child's Age (Years) <span class="text-red-500">*</span></label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fas fa-calendar-day"></i></span>
+                    <input type="number" id="child-age" required min="0" max="18" placeholder="e.g. 5" class="w-full pl-10 pr-4 py-3 border border-slate-200 rounded-xl text-sm form-input-focus transition-all text-slate-800">
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Parent's Name -->
+                <div>
+                  <label for="parent-name" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Parent/Guardian Name <span class="text-red-500">*</span></label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fas fa-user"></i></span>
+                    <input type="text" id="parent-name" required placeholder="e.g. Rajesh Sharma" class="w-full pl-10 pr-4 py-3 border border-slate-200 rounded-xl text-sm form-input-focus transition-all text-slate-800">
+                  </div>
+                </div>
+
+                <!-- Contact Mobile -->
+                <div>
+                  <label for="contact-phone" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Mobile Number <span class="text-red-500">*</span></label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fas fa-phone"></i></span>
+                    <input type="tel" id="contact-phone" required pattern="[0-9]{10}" placeholder="10-digit mobile, e.g. 9876543210" class="w-full pl-10 pr-4 py-3 border border-slate-200 rounded-xl text-sm form-input-focus transition-all text-slate-800">
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <!-- Preferred Date -->
+                <div>
+                  <label for="pref-date" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Preferred Appointment Date <span class="text-red-500">*</span></label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="far fa-calendar-alt"></i></span>
+                    <input type="date" id="pref-date" required class="w-full pl-10 pr-4 py-3 border border-slate-200 rounded-xl text-sm form-input-focus transition-all text-slate-800">
+                  </div>
+                </div>
+
+                <!-- Department / Specialization -->
+                <div>
+                  <label for="department" class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">Select Clinical Care <span class="text-red-500">*</span></label>
+                  <div class="relative">
+                    <span class="absolute inset-y-0 left-0 pl-3 flex items-center text-slate-400"><i class="fas fa-hospital-user"></i></span>
+                    <select id="department" required class="w-full pl-10 pr-4 py-3 border border-slate-200 rounded-xl text-sm form-input-focus transition-all text-slate-800 bg-white">
+                      <option value="" disabled selected>Choose Specialty...</option>
+                      <option value="General Pediatrics">General Pediatrics Care</option>
+                      <option value="Pediatric Gastro-Liver">Pediatric Gastrointestinal & Liver Clinic</option>
+                      <option value="Child Nutrition">Childhood Growth & Nutrition Clinic</option>
+                      <option value="Vaccinations">Immunizations & Vaccinations</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <button type="submit" id="booking-submit-btn" class="w-full btn-shimmer bg-gradient-to-r from-teal-500 to-sky-500 hover:from-teal-600 hover:to-sky-600 text-white font-bold py-4 rounded-xl shadow-lg transition-all flex items-center justify-center space-x-3">
+                  <span>Submit Appointment Booking</span>
+                  <!-- Spinner -->
+                  <svg id="booking-loader" class="animate-spin h-5 w-5 text-white hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                  </svg>
+                </button>
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section id="reviews" class="py-20 md:py-28 bg-slate-50 border-t border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Title -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-3 reveal-item">
+        <span class="text-teal-600 font-bold uppercase tracking-widest text-xs">Success Stories</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
+          What Parents Say About SuperKids
+        </h2>
+        <div class="w-16 h-1 bg-gradient-to-r from-teal-500 to-sky-500 mx-auto rounded-full mt-2"></div>
+        <p class="text-slate-600 text-sm sm:text-base pt-2">
+          Real feedback from parents who trusted Dr. Afzal Ehsan for their children's pediatric and gastric medical concerns.
+        </p>
+      </div>
+
+      <!-- Testimonials Slider Wrapper -->
+      <div class="max-w-4xl mx-auto relative px-4 sm:px-8 reveal-item">
+        
+        <div class="overflow-hidden bg-white rounded-3xl border border-slate-100 shadow-xl p-8 sm:p-12 relative">
+          <!-- Quote background decoration -->
+          <div class="absolute top-4 right-8 text-teal-50 text-8xl font-serif select-none pointer-events-none">“</div>
+          
+          <div class="testimonial-container relative overflow-hidden h-72 sm:h-56">
+            <div class="testimonial-track flex h-full transition-transform duration-500 ease-in-out" style="transform: translateX(0%);">
+              
+              <!-- Slide 1 -->
+              <div class="testimonial-slide w-full flex-shrink-0 flex flex-col justify-between h-full px-2">
+                <p class="text-slate-600 italic text-sm sm:text-base leading-relaxed">
+                  "Dr. Afzal Ehsan is an exceptional pediatrician and pediatric gastroenterologist. My daughter was suffering from chronic abdominal pain for months, and we went to multiple clinics in Lucknow. Dr. Afzal diagnosed the lactose intolerance within one visit and gave a simple diet chart. Her pain is completely gone now! Highly recommend."
+                </p>
+                <div class="flex items-center space-x-4 pt-6 border-t border-slate-100">
+                  <div class="w-12 h-12 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center font-bold text-sm">
+                    SK
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-slate-900 text-sm">Shweta Kapoor</h4>
+                    <span class="text-xs text-slate-400">Mother of 6yo Ananya (Hazratganj)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 2 -->
+              <div class="testimonial-slide w-full flex-shrink-0 flex flex-col justify-between h-full px-2">
+                <p class="text-slate-600 italic text-sm sm:text-base leading-relaxed">
+                  "Excellent clinical approach. Dr. Afzal is very polite and doesn't prescribe unnecessary medicines. The clinic has a kids-friendly layout which made my son very comfortable during his general checkup and booster vaccinations. Booking process was smooth."
+                </p>
+                <div class="flex items-center space-x-4 pt-6 border-t border-slate-100">
+                  <div class="w-12 h-12 rounded-full bg-sky-100 text-sky-600 flex items-center justify-center font-bold text-sm">
+                    RM
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-slate-900 text-sm">Rajeev Mishra</h4>
+                    <span class="text-xs text-slate-400">Father of 3yo Vihaan (Gomti Nagar)</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide 3 -->
+              <div class="testimonial-slide w-full flex-shrink-0 flex flex-col justify-between h-full px-2">
+                <p class="text-slate-600 italic text-sm sm:text-base leading-relaxed">
+                  "Dr. Afzal Ehsan managed our child's jaundice recovery path seamlessly. As parents, we were extremely stressed, but his calm explanation of the medical symptoms, standard diagnostics, and regular follow-ups saved us. Best pediatric liver doctor in Lucknow."
+                </p>
+                <div class="flex items-center space-x-4 pt-6 border-t border-slate-100">
+                  <div class="w-12 h-12 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center font-bold text-sm">
+                    AK
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-slate-900 text-sm">Amit Khan</h4>
+                    <span class="text-xs text-slate-400">Father of Newborn Zain (Vikas Nagar)</span>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Carousel Controls -->
+          <div class="absolute bottom-6 right-8 sm:right-12 flex space-x-3">
+            <button id="prev-testimonial-btn" class="w-10 h-10 rounded-full border border-slate-200 hover:border-teal-500 hover:text-teal-600 text-slate-500 flex items-center justify-center transition-all bg-white" aria-label="Previous review">
+              <i class="fas fa-chevron-left text-xs"></i>
+            </button>
+            <button id="next-testimonial-btn" class="w-10 h-10 rounded-full border border-slate-200 hover:border-teal-500 hover:text-teal-600 text-slate-500 flex items-center justify-center transition-all bg-white" aria-label="Next review">
+              <i class="fas fa-chevron-right text-xs"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Carousel Navigation Dots -->
+        <div id="carousel-dots" class="flex justify-center space-x-2 mt-8">
+          <!-- Dots dynamically populated by JS -->
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT US SECTION -->
+  <section id="contact" class="py-20 md:py-28 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+        
+        <!-- Contact Information (Left) -->
+        <div class="lg:col-span-5 flex flex-col justify-between reveal-item">
+          <div class="space-y-6">
+            <div class="space-y-2">
+              <span class="text-teal-600 font-bold uppercase tracking-widest text-xs block">Locate Us</span>
+              <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Visit the Clinic</h2>
+              <div class="w-16 h-1 bg-gradient-to-r from-teal-500 to-sky-500 rounded-full mt-2"></div>
+            </div>
+            
+            <p class="text-slate-600 text-sm leading-relaxed">
+              We are located in Vikalp Khand, Gomti Nagar, easily accessible via public transit and Malhaur Railway Station Road.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <!-- Location Address -->
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center flex-shrink-0 mt-1">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm mb-0.5">Address Location</h4>
+                  <p class="text-xs text-slate-500 leading-relaxed font-medium">
+                    C-4/1, Malhaur Railway Station Road, opposite to Sky Jumper Trampoline Park, Ganga Vihar, Vikalp Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010
+                  </p>
+                </div>
+              </div>
+
+              <!-- Contact Numbers -->
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center flex-shrink-0 mt-1">
+                  <i class="fas fa-phone-alt"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm mb-0.5">Contact Call Booking</h4>
+                  <p class="text-xs text-slate-500">
+                    Clinic Helpline: <a href="tel:07800094446" class="text-teal-600 font-semibold hover:underline">07800094446</a>
+                  </p>
+                  <p class="text-[10px] text-slate-400">Available for calls between 9 AM - 8 PM</p>
+                </div>
+              </div>
+
+              <!-- Timing Info -->
+              <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 rounded-xl bg-orange-50 text-orange-500 flex items-center justify-center flex-shrink-0 mt-1">
+                  <i class="fas fa-clock"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-slate-900 text-sm mb-0.5">Clinical Timings</h4>
+                  <p class="text-xs text-slate-500">Monday - Saturday (Sunday Closed)</p>
+                  <p class="text-xs font-semibold text-slate-600">Morning: 09:00 AM - 01:00 PM</p>
+                  <p class="text-xs font-semibold text-slate-600">Evening: 04:30 PM - 08:00 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick FAQ / Support Action -->
+          <div class="pt-8 border-t border-slate-100/60 mt-8 sm:mt-0">
+            <h4 class="font-bold text-slate-800 text-xs uppercase tracking-wider mb-3">Quick Actions</h4>
+            <div class="flex space-x-3">
+              <a href="tel:07800094446" class="bg-teal-50 hover:bg-teal-100 text-teal-800 text-xs font-bold py-2.5 px-5 rounded-full transition-colors flex items-center space-x-2">
+                <i class="fas fa-phone-alt"></i>
+                <span>Call Clinic</span>
+              </a>
+              <a href="https://wa.me/917800094446" target="_blank" class="bg-emerald-50 hover:bg-emerald-100 text-emerald-800 text-xs font-bold py-2.5 px-5 rounded-full transition-colors flex items-center space-x-2">
+                <i class="fab fa-whatsapp"></i>
+                <span>WhatsApp Chat</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Iframe (Right) -->
+        <div class="lg:col-span-7 reveal-item delay-200">
+          <div class="h-full min-h-[350px] w-full rounded-3xl overflow-hidden border border-slate-100 shadow-lg relative bg-slate-100">
+            <!-- Real interactive Google Map targeting the clinic location -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.3970228308815!2d81.0253818!3d26.8591316!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399be3ba928a6fcf%3A0xe54ef98b1ef05988!2sMalhaur%20Rly%20Station%20Rd%2C%20Lucknow%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1718667600000" 
+              width="100%" 
+              height="100%" 
+              style="border:0; min-height: 350px;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="SuperKids Clinic Google Maps Location">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SUCCESS MODAL (Booking Simulator Feedback) -->
+  <div id="success-modal" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm items-center justify-center p-4 hidden transition-opacity duration-300">
+    <div class="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-100 transform transition-transform duration-300 scale-100 animate-pulse-soft" style="animation-duration: 4s">
+      
+      <!-- Top banner of modal -->
+      <div class="bg-gradient-to-r from-teal-500 to-sky-500 p-8 text-center text-white relative">
+        <!-- Close icon button -->
+        <button id="close-modal-btn" class="absolute top-4 right-4 text-white/80 hover:text-white transition-colors" aria-label="Close success details">
+          <i class="fas fa-times text-xl"></i>
+        </button>
+        
+        <!-- Big Check Circle -->
+        <div class="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center mx-auto mb-4 text-3xl">
+          <i class="fas fa-check-double text-white"></i>
+        </div>
+        
+        <h3 class="text-xl font-bold uppercase tracking-wider text-teal-50">Appointment Request Simulated Successfully!</h3>
+        <p class="text-xs text-teal-100 mt-1">SuperKids Clinic Scheduling Protocol Complete</p>
+      </div>
+
+      <!-- Ticket Body -->
+      <div class="p-8 space-y-6">
+        
+        <!-- Ticket header with dynamic Booking ID -->
+        <div class="flex justify-between items-center pb-4 border-b border-dashed border-slate-200">
+          <div>
+            <span class="text-2xs text-slate-400 font-bold uppercase tracking-wider block">Booking Number</span>
+            <span id="modal-booking-id" class="text-lg font-bold text-teal-600">SK-2026-0000</span>
+          </div>
+          <div class="text-right">
+            <span class="text-2xs text-slate-400 font-bold uppercase tracking-wider block">Status</span>
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-2xs font-semibold bg-emerald-100 text-emerald-800">
+              Simulated Success
+            </span>
+          </div>
+        </div>
+
+        <!-- Appointment Details list -->
+        <div class="grid grid-cols-2 gap-4 text-sm">
+          <div>
+            <span class="text-2xs text-slate-400 font-bold uppercase tracking-wider block">Child Patient</span>
+            <span id="modal-child-name" class="font-bold text-slate-900">Name</span>
+          </div>
+          <div>
+            <span class="text-2xs text-slate-400 font-bold uppercase tracking-wider block">Parent/Guardian</span>
+            <span id="modal-parent-name" class="font-bold text-slate-900">Parent Name</span>
+          </div>
+          <div>
+            <span class="text-2xs text-slate-400 font-bold uppercase tracking-wider block">Specialty Care</span>
+            <span id="modal-dept" class="font-bold text-slate-900">Department</span>
+          </div>
+          <div>
+            <span class="text-2xs text-slate-400 font-bold uppercase tracking-wider block">Requested Date</span>
+            <span id="modal-date" class="font-bold text-slate-900">Date</span>
+          </div>
+        </div>
+
+        <!-- Address and instructions card -->
+        <div class="bg-slate-50 border border-slate-100 rounded-2xl p-4 space-y-2 text-xs text-slate-600">
+          <p class="font-bold text-slate-700"><i class="fas fa-map-marker-alt text-teal-600 mr-1.5"></i> Clinic Location Details:</p>
+          <p class="leading-relaxed">
+            C-4/1, Malhaur Railway Station Road, opposite to Sky Jumper Trampoline Park, Ganga Vihar, Vikalp Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010
+          </p>
+          <div class="pt-2 border-t border-slate-200/60 text-2xs text-slate-500">
+            <strong>Next Steps:</strong> In a live application, our coordinator would contact you via phone or WhatsApp to finalize your slot timing within 2 hours. Keep your phone handy!
+          </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="pt-2">
+          <button onclick="window.print()" class="w-full bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold py-3 rounded-xl transition-all flex items-center justify-center space-x-2 text-sm mb-3">
+            <i class="fas fa-print"></i>
+            <span>Print Appointment Slip</span>
+          </button>
+          <button onclick="document.getElementById('close-modal-btn').click()" class="w-full bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 rounded-xl shadow transition-all text-sm">
+            Okay, Close Preview
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-900 text-slate-400 py-16 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+        
+        <!-- Column 1: Brand & Specializations -->
+        <div class="space-y-4">
+          <a href="#home" class="flex items-center space-x-3">
+            <div class="w-10 h-10 rounded-lg bg-teal-500 flex items-center justify-center text-white shadow">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 21C16.9706 21 21 16.9706 21 12C21 7.02944 16.9706 3 12 3C7.02944 3 3 7.02944 3 12C3 16.9706 7.02944 21 12 21Z" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 8V16M8 12H16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <span class="text-lg font-bold tracking-tight text-white">Super<span class="text-teal-400">Kids</span></span>
+          </a>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            SuperKids : Child Care & Gastro-Liver Clinic provides clinical child healthcare, gastrointestinal diagnosis, and pediatric immunizations in Lucknow.
+          </p>
+          <div class="flex space-x-4 pt-2">
+            <a href="#" class="text-slate-500 hover:text-white transition-colors" aria-label="Facebook Profile"><i class="fab fa-facebook-f text-sm"></i></a>
+            <a href="#" class="text-slate-500 hover:text-white transition-colors" aria-label="Instagram Profile"><i class="fab fa-instagram text-sm"></i></a>
+            <a href="#" class="text-slate-500 hover:text-white transition-colors" aria-label="YouTube Channel"><i class="fab fa-youtube text-sm"></i></a>
+            <a href="https://wa.me/917800094446" class="text-slate-500 hover:text-white transition-colors" aria-label="WhatsApp Contact"><i class="fab fa-whatsapp text-sm"></i></a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="space-y-4">
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider">Quick Navigation</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#home" class="hover:text-teal-400 transition-colors">Home Landing</a></li>
+            <li><a href="#about" class="hover:text-teal-400 transition-colors">About the Clinic</a></li>
+            <li><a href="#services" class="hover:text-teal-400 transition-colors">Specialized Services</a></li>
+            <li><a href="#reviews" class="hover:text-teal-400 transition-colors">Success Stories</a></li>
+            <li><a href="#appointment" class="hover:text-teal-400 transition-colors">Book Consultation</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Taglines / Specialties -->
+        <div class="space-y-4">
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider">Specialties in Lucknow</h4>
+          <ul class="space-y-2 text-xs text-slate-500">
+            <li><i class="fas fa-check text-teal-500 mr-2 text-2xs"></i> Pediatric Gastro specialist</li>
+            <li><i class="fas fa-check text-teal-500 mr-2 text-2xs"></i> Childhood liver diseases doctor</li>
+            <li><i class="fas fa-check text-teal-500 mr-2 text-2xs"></i> Neonatal jaundice consulting</li>
+            <li><i class="fas fa-check text-teal-500 mr-2 text-2xs"></i> Painless child immunizations</li>
+            <li><i class="fas fa-check text-teal-500 mr-2 text-2xs"></i> Childhood nutrition planner</li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact Support -->
+        <div class="space-y-4">
+          <h4 class="font-bold text-white text-xs uppercase tracking-wider">Contact & Address</h4>
+          <p class="text-xs text-slate-500 leading-relaxed">
+            C-4/1, Malhaur Railway Station Road, Vikalp Khand, Gomti Nagar, Lucknow, UP 226010
+          </p>
+          <p class="text-xs">
+            Phone Booking: <a href="tel:07800094446" class="text-white hover:text-teal-400 transition-colors font-bold">07800094446</a>
+          </p>
+          <div class="bg-slate-800/50 border border-slate-700/50 p-3.5 rounded-xl">
+            <span class="text-2xs uppercase tracking-wider block font-bold text-slate-400 mb-1">Clinic Status</span>
+            <span class="text-xs font-semibold text-emerald-400 flex items-center">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 inline-block mr-2 animate-pulse"></span>
+              Accepting Patients
+            </span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Credits -->
+      <div class="pt-12 mt-12 border-t border-slate-800 text-center text-xs text-slate-600 flex flex-col sm:flex-row justify-between items-center space-y-4 sm:space-y-0">
+        <p>&copy; <span id="current-year">2026</span> SuperKids Clinic. All Rights Reserved.</p>
+        <p class="font-semibold text-slate-500">Design & Idea by Afzal Ehsan | All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Link script file -->
+  <script src="app.js"></script>
+</body>
+</html>
